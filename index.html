@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bootstrap-demo</title>
+     <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="inicio">Academia Web</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://www.samsung.com/latin/microsite/ecuador/?msockid=23872898cd0661e82b733fbfccca6066">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/BTS_Arirang_Tour_logo.jpg/1280px-BTS_Arirang_Tour_logo.jpg">Cursos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://0.soompi.io/wp-content/uploads/2023/06/08060531/BTS-5.jpeg">Contactos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero bg-gradient py-5">
+  <div class="container d-flex align-items-center justify-content-center" style="min-height: 500px;">
+    <div class="text-center">
+      <h1 class="display-3 fw-bold mb-4">Título Principal Centrado</h1>
+      <button class="btn btn-primary btn-lg">Boton de accion principal</button>
+    </div>
+  </div>
+</section>
+
+
+<section id="cursos" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Cursoss</h2>
+    
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Curso de cocina</h5>
+            <p class="card-text">Aprende a crear platos deliciosos y presentaciones atractivas.</p>
+            <a href="#" class="btn btn-primary">Más información</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Curso de canto</h5>
+            <p class="card-text">Domina las técnicas de canto y mejora tu voz con ejercicios prácticos.</p>
+            <a href="#" class="btn btn-primary">Más información</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Cursos de piano</h5>
+            <p class="card-text">Aprende a tocar el piano con tecnicas efectiva</p>
+            <a href="#" class="btn btn-primary">Más información</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Contacto</h2>
+    <form>
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombres</label>
+        <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" />
+      </div>
+      <div class="mb-3">
+        <label for="correo" class="form-label">Correo electrónico</label>
+        <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com" />
+      </div>
+      <div class="mb-3">
+        <label for="mensaje" class="form-label">Mensaje</label>
+        <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+    </form>
+  </div>
+</section>
+
+  </body>
+</html>
